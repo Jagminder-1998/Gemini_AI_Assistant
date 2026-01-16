@@ -6,7 +6,14 @@ Python 3.11 (Windows)
 """
 
 from google import genai
-from config import API_KEY
+import os
+from google import genai
+
+API_KEY = os.getenv("GEMINI_API_KEY")
+
+if not API_KEY:
+    raise RuntimeError("GEMINI_API_KEY not found in environment variables")
+
 import speech_recognition as sr
 import pyttsx3
 import time
