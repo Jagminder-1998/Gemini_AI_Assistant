@@ -1,1 +1,3 @@
-API_KEY = "AIzaSyCWtj-C0J6tiHBFY5lpiABSOQvd8Hqoh4M"
+import os
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
+
